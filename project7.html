@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Random Number</title>
+</head>
+<body>
+  <button onclick="printRandom()">Get Random Number</button>
+  <p id="result"></p>
+
+  <script>
+    function printRandom() {
+      let num = Math.floor(Math.random() * 100) + 1; // random number 1–100
+      document.getElementById("result").innerText = "🎲 " + num;
+    }
+  </script>
+</body>
+</html>
